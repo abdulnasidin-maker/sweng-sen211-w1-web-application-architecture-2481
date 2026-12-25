@@ -29,14 +29,19 @@ The server successfully processed the request and returned a 200 OK status. The 
 
 ## 4. Screenshots
 
-- `exercise_1_1_network_trace.png` – Shows the selected network request and its headers.
-- `exercise_1_1_response_payload.png` – Shows the JSON response payload.
+### Network Request Trace
+
+![Network Trace](exercise_1_1_network_trace.png)
+
+### Response Payload
+
+![Response Payload](exercise_1_1_response_payload.png)
 
 ## 5. Three-Tier Architecture
 
-The architecture diagram is provided in `three_tier_architecture.svg`.
+![Three-Tier Architecture](3-tier-architecture.svg)
 
-It illustrates the three main tiers:
+The diagram illustrates the three main tiers:
 
 1. Presentation Tier – Browser (User Interface).
 2. Application Tier – Web Application Server.
