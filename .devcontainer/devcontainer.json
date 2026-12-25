@@ -1,6 +1,6 @@
 {
   "name": "SWENG LAB: Web Application Architecture & JavaScript Fundamentals",
-  "image": "mcr.microsoft.com/devcontainers/javascript-node:22-bookworm",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
   "features": {
     "ghcr.io/devcontainers/features/git:1": {}
   },
@@ -21,6 +21,6 @@
       }
     }
   },
-  "remoteUser": "vscode",
+  "remoteUser": "node",
   "postCreateCommand": "npm install 2>/dev/null || true"
 }
